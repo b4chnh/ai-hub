@@ -8,7 +8,7 @@ A native menu bar app for checking AI quotas, switching supported accounts, and 
 
 ## What you can do
 
-- Check usage and reset times for **Codex, Antigravity, Claude, and Grok**. Pin up to two account metrics to your menu bar.
+- Check usage and reset times for **Codex, Antigravity, Claude, and Grok**. Pin account metrics to your menu bar.
 - Save and switch between **Codex Desktop** or **Antigravity** accounts. Each account has its own usage card and refresh controls.
 - Monitor CPU, memory, disk, temperature, network activity, and resource-heavy processes. Run a network speed test or check devices on the local network.
 - Put an AI Hub widget on your desktop for a quick look at quotas and system metrics.
@@ -35,7 +35,7 @@ AI Hub là ứng dụng thanh menu macOS để xem hạn mức AI, chuyển tài
 
 ### Bạn có thể làm gì với AI Hub
 
-- Xem hạn mức và thời điểm đặt lại của **Codex, Antigravity, Claude và Grok**. Ghim tối đa hai chỉ số tài khoản lên thanh menu.
+- Xem hạn mức và thời điểm đặt lại của **Codex, Antigravity, Claude và Grok**. Ghim chỉ số tài khoản lên thanh menu.
 - Lưu và chuyển giữa các tài khoản **Codex Desktop** hoặc **Antigravity**. Mỗi tài khoản có thẻ hạn mức và nút làm mới riêng.
 - Theo dõi CPU, RAM, ổ đĩa, nhiệt độ, mạng và tiến trình dùng nhiều tài nguyên. Đo tốc độ mạng hoặc kiểm tra thiết bị trong mạng nội bộ.
 - Thêm widget AI Hub lên màn hình nền để xem nhanh hạn mức và chỉ số hệ thống.
