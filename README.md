@@ -2,7 +2,7 @@
 
 A native menu bar app for checking AI quotas, switching supported accounts, and monitoring your Mac.
 
-**[Download v1.0.8](https://github.com/b4chnh/ai-hub/releases/tag/v1.0.8)** · [Feature tour](https://b4chnh.github.io/ai-hub/) · [Tiếng Việt](#tiếng-việt)
+**[Download v1.1.0](https://github.com/b4chnh/ai-hub/releases/download/v1.1.0/AI-Hub-1.1.0-macOS-arm64.dmg)** · [Feature tour](https://b4chnh.github.io/ai-hub/) · [Tiếng Việt](#tiếng-việt)
 
 ## What you can do
 
@@ -16,7 +16,7 @@ The **v1.1.0 preview** adds display profiles and virtual displays, the **Until d
 ## Install
 
 1. Use an **Apple Silicon Mac (M1 or later)** running **macOS 14 or later**.
-2. Open the [v1.0.8 release](https://github.com/b4chnh/ai-hub/releases/tag/v1.0.8) and download the attached DMG.
+2. Open the [v1.1.0 release]([https://github.com/b4chnh/ai-hub/releases/download/v1.1.0/AI-Hub-1.1.0-macOS-arm64.dmg]) and download the attached DMG.
 3. Open the DMG and drag **AI Hub** to **Applications**. Open the app from Applications and find its icon in the menu bar.
 
 This repository hosts public installers and the feature site. The application source is maintained privately. GitHub’s automatically generated source archives contain this repository’s files. Use the attached DMG for installation.
@@ -29,7 +29,7 @@ Saved AI account credentials are stored locally in macOS Keychain. The feature s
 
 AI Hub là ứng dụng thanh menu macOS để xem hạn mức AI, chuyển tài khoản được hỗ trợ và theo dõi máy Mac.
 
-**[Tải v1.0.8](https://github.com/b4chnh/ai-hub/releases/tag/v1.0.8)** · [Xem tính năng](https://b4chnh.github.io/ai-hub/vi/)
+**[Tải v1.0.8](https://github.com/b4chnh/ai-hub/releases/download/v1.1.0/AI-Hub-1.1.0-macOS-arm64.dmg)** · [Xem tính năng](https://b4chnh.github.io/ai-hub/vi/)
 
 ### Bạn có thể làm gì với AI Hub
 
@@ -43,7 +43,7 @@ AI Hub là ứng dụng thanh menu macOS để xem hạn mức AI, chuyển tài
 ### Cài đặt
 
 1. Dùng máy Mac **Apple Silicon (M1 trở lên)** chạy **macOS 14 trở lên**.
-2. Mở [trang phát hành v1.0.8](https://github.com/b4chnh/ai-hub/releases/tag/v1.0.8) và tải tệp DMG đính kèm.
+2. Mở [trang phát hành v1.0.8](https://github.com/b4chnh/ai-hub/releases/download/v1.1.0/AI-Hub-1.1.0-macOS-arm64.dmg) và tải tệp DMG đính kèm.
 3. Mở DMG, kéo **AI Hub** vào **Applications**, rồi mở ứng dụng từ đó. Biểu tượng AI Hub xuất hiện trên thanh menu.
 
 Kho này lưu bộ cài công khai và trang giới thiệu. Mã nguồn ứng dụng được duy trì riêng tư. Các gói mã nguồn do GitHub tự tạo chứa các tệp trong kho này. Dùng tệp DMG đính kèm để cài ứng dụng.
