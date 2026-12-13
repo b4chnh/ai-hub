@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Track AI quotas, switch supported accounts, and monitor your Mac from one native menu bar app.">
+  <meta name="theme-color" content="#0b0e14">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI Hub for macOS · AI quotas and system monitoring">
+  <meta property="og:description" content="Track AI quotas, switch supported accounts, and monitor your Mac from one native menu bar app.">
+  <meta property="og:url" content="https://b4chnh.github.io/ai-hub/">
+  <title>AI Hub for macOS · AI quotas and system monitoring</title>
+  <link rel="canonical" href="https://b4chnh.github.io/ai-hub/">
+  <link rel="alternate" hreflang="en" href="https://b4chnh.github.io/ai-hub/">
+  <link rel="alternate" hreflang="vi" href="https://b4chnh.github.io/ai-hub/vi/">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><img src="./assets/app-icon.png" alt="" width="34" height="34">AI Hub</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#new">What’s new</a>
+        <a href="#download">Download</a>
+      </nav>
+      <nav class="languages" aria-label="Language">
+        <a href="./" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+        <a href="./vi/" hreflang="vi" lang="vi" aria-label="Tiếng Việt">VI</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true"></span>Built for macOS</p>
+          <h1 id="hero-title">Your AI accounts.<br><em>Your Mac.</em></h1>
+          <p class="intro">Check AI quotas, switch supported accounts, and see how your Mac is running. All from the menu bar.</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/tag/v1.0.8">Get AI Hub · v1.0.8 <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="#features">Explore features <span aria-hidden="true">↘</span></a>
+          </div>
+          <p class="requirements">macOS 14 or later · Apple Silicon</p>
+        </div>
+        <figure class="preview">
+          <div class="preview-shell" data-demo>
+            <div class="preview-top">
+              <div class="preview-brand"><img src="./assets/app-icon.png" alt="" width="26" height="26"> AI Hub</div>
+              <span class="demo-label"><span aria-hidden="true"></span>Fictional demo</span>
+            </div>
+            <div class="demo-tabs" role="tablist" aria-label="Interactive app preview" hidden>
+                <button type="button" role="tab" id="tab-cloud" aria-controls="panel-cloud" aria-selected="true" tabindex="0">Cloud AI</button>
+                <button type="button" role="tab" id="tab-system" aria-controls="panel-system" aria-selected="false" tabindex="-1">System</button>
+                <button type="button" role="tab" id="tab-displays" aria-controls="panel-displays" aria-selected="false" tabindex="-1">Displays</button>
+            </div>
+            <div class="demo-body">
+              <section class="demo-panel" id="panel-cloud" role="tabpanel" aria-labelledby="tab-cloud" tabindex="0">
+                <h2>AI usage</h2>
+                <div class="account-grid">
+                  <div class="account-card">
+                    <span class="provider-mark" aria-hidden="true">C</span>
+                    <div class="account-name"><strong>Codex</strong><small>Demo account</small></div>
+                    <span class="account-value">72% <small>remaining</small></span>
+                    <meter min="0" max="100" value="72" aria-label="Codex · remaining">72%</meter>
+                    <span class="account-reset">Reset in 3h 20m</span>
+                  </div>
+                  <div class="account-card">
+                    <span class="provider-mark" aria-hidden="true">A</span>
+                    <div class="account-name"><strong>Antigravity</strong><small>Demo workspace</small></div>
+                    <span class="account-value">54% <small>remaining</small></span>
+                    <meter min="0" max="100" value="54" aria-label="Antigravity · remaining">54%</meter>
+                    <span class="account-reset">Reset in 1h 10m</span>
+                  </div>
+                  <div class="account-card">
+                    <span class="provider-mark" aria-hidden="true">Cl</span>
+                    <div class="account-name"><strong>Claude</strong><small>Demo account</small></div>
+                    <span class="account-value">86% <small>remaining</small></span>
+                    <meter min="0" max="100" value="86" aria-label="Claude · remaining">86%</meter>
+                    <span class="account-reset">Reset in 5h 40m</span>
+                  </div>
+                  <div class="account-card">
+                    <span class="provider-mark" aria-hidden="true">G</span>
+                    <div class="account-name"><strong>Grok</strong><small>Demo account</small></div>
+                    <span class="account-value">63% <small>remaining</small></span>
+                    <meter min="0" max="100" value="63" aria-label="Grok · remaining">63%</meter>
+                    <span class="account-reset">Reset in 2h 15m</span>
+                  </div>
+                </div>
+              </section>
+              <section class="demo-panel" id="panel-system" role="tabpanel" aria-labelledby="tab-system" tabindex="0" hidden>
+                <h2>System overview</h2>
+                <div class="system-grid">
+                  <div><span>CPU usage</span><strong>24%</strong></div>
+                  <div><span>Memory used</span><strong>11.8 GB</strong></div>
+                  <div><span>Disk free</span><strong>126 GB</strong></div>
+                </div>
+                <figure class="chart">
+                  <figcaption>CPU · past 5 minutes</figcaption>
+                  <div class="chart-bars" aria-hidden="true"><i style="--value:18%"></i><i style="--value:25%"></i><i style="--value:21%"></i><i style="--value:35%"></i><i style="--value:32%"></i><i style="--value:27%"></i><i style="--value:38%"></i><i style="--value:44%"></i><i style="--value:41%"></i><i style="--value:55%"></i><i style="--value:48%"></i><i style="--value:44%"></i><i style="--value:62%"></i><i style="--value:68%"></i><i style="--value:52%"></i><i style="--value:59%"></i><i style="--value:43%"></i><i style="--value:32%"></i><i style="--value:38%"></i><i style="--value:29%"></i><i style="--value:34%"></i><i style="--value:47%"></i><i style="--value:43%"></i><i style="--value:39%"></i></div>
+                </figure>
+              </section>
+              <section class="demo-panel" id="panel-displays" role="tabpanel" aria-labelledby="tab-displays" tabindex="0" hidden>
+                <h2>Display layout</h2>
+                <div class="display-pair">
+                  <div class="monitor external"><span>External display</span></div>
+                  <div class="monitor builtin"><span>Built-in display</span></div>
+                </div>
+                <div class="profile"><span>Saved profile</span><strong>Demo layout</strong></div>
+              </section>
+            </div>
+          </div>
+          <figcaption class="preview-caption">Interactive preview with fictional accounts and simulated Mac metrics.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Keep everyday controls close.</h2>
+      <div class="feature-grid">
+          <article class="feature-card"><h3>AI usage</h3><p>See quota and reset times for Codex, Antigravity, Claude, and Grok. Pin up to two account metrics to the menu bar.</p></article>
+          <article class="feature-card"><h3>Account switching</h3><p>Save multiple Codex Desktop or Antigravity accounts and switch from their cards. Each account has its own quota and refresh controls.</p></article>
+          <article class="feature-card"><h3>System monitoring</h3><p>Follow CPU, memory, disk, temperature, and network activity. See which processes are using the most CPU or memory.</p></article>
+          <article class="feature-card"><h3>Widgets and network tools</h3><p>Check the desktop widget for a quick overview. Use the network speed test or inspect devices on your local network.</p></article>
+      </div>
+    </section>
+    <section class="wrap section" id="new" aria-labelledby="new-title">
+      <div class="new-panel">
+        <p class="eyebrow"><span aria-hidden="true"></span>v1.1.0 preview</p>
+        <h2 id="new-title">Set up your workspace. Let jobs finish.</h2>
+        <p class="section-intro">These features are in the v1.1.0 preview build. The public download below is v1.0.8.</p>
+        <div class="feature-grid">
+          <article class="feature-card"><h3>Display profiles</h3><p>Save and restore layouts, group displays, and create virtual screens. Hardware controls vary by display.</p></article>
+          <article class="feature-card"><h3>Until done</h3><p>Defer idle sleep during recognized terminal commands, transfers, and CLI agent activity. Set a time limit when you need one.</p></article>
+          <article class="feature-card"><h3>Fan control</h3><p>See fan speed and CPU temperature on supported Macs. Switching to Full blast requires system access and compatible hardware.</p></article>
+          <article class="feature-card"><h3>Cleanup review</h3><p>Review eligible caches and see real disk space before and after cleanup. Local Time Machine snapshot thinning can remove local restore points.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section install" id="download" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title">Get AI Hub for your Mac.</h2>
+        <p class="section-intro">Requires Apple Silicon (M1 or later) and macOS 14 or later. Open the DMG from the release page and drag AI Hub to Applications.</p>
+        <p class="privacy">Saved AI account credentials are stored locally in macOS Keychain.</p>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/tag/v1.0.8">Get AI Hub · v1.0.8 <span aria-hidden="true">↓</span></a>
+        <a class="button secondary" href="https://github.com/b4chnh/ai-hub">View on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><img src="./assets/app-icon.png" alt="" width="28" height="28">AI Hub</a>
+      <span>Native macOS menu bar app</span>
+      <a href="https://github.com/b4chnh/ai-hub/releases">GitHub Releases <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
