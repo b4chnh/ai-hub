@@ -14,7 +14,7 @@
   <link rel="alternate" hreflang="en" href="https://b4chnh.github.io/ai-hub/">
   <link rel="alternate" hreflang="vi" href="https://b4chnh.github.io/ai-hub/vi/">
   <link rel="icon" type="image/png" href="../assets/app-icon.png">
-  <link rel="stylesheet" href="../assets/site.css?v=1.1.1">
+  <link rel="stylesheet" href="../assets/site.css?v=1.1.5">
   <script src="../assets/site.js" defer></script>
 </head>
 <body>
@@ -41,7 +41,7 @@
           <h1 id="hero-title">Tài khoản AI.<br><em>Máy Mac của bạn.</em></h1>
           <p class="intro">Xem hạn mức AI, chuyển tài khoản được hỗ trợ và theo dõi tình trạng máy Mac ngay từ thanh menu.</p>
           <div class="actions">
-            <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/download/v1.1.1/AI-Hub-1.1.1-macOS-arm64.dmg">Tải AI Hub · v1.1.1 <span aria-hidden="true">↓</span></a>
+            <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/download/v1.1.5/AI-Hub-1.1.5-macOS-arm64.dmg">Tải AI Hub · v1.1.5 <span aria-hidden="true">↓</span></a>
             <a class="button secondary" href="#features">Khám phá tính năng <span aria-hidden="true">↘</span></a>
           </div>
           <p class="requirements">macOS 14 trở lên · Apple Silicon</p>
@@ -59,7 +59,7 @@
           </div>
           <figure class="shot-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
             <a class="shot-link" href="../assets/overview.png" target="_blank" rel="noopener" aria-label="Xem ảnh gốc · Tổng quan">
-              <img src="../assets/overview.png" alt="Tab Tổng quan của AI Hub với chỉ số máy Mac và hạn mức AI" decoding="async">
+              <img src="../assets/overview.png" alt="Tab Tổng quan của AI Hub với chỉ số máy Mac và hạn mức AI" decoding="sync" fetchpriority="high">
             </a>
             <figcaption>Xem tình trạng hệ thống và hạn mức AI trong cùng bảng điều khiển trên thanh menu.</figcaption>
           </figure>
@@ -76,8 +76,8 @@
             <figcaption>Theo dõi CPU, RAM, ổ đĩa và mạng, rồi xem chi tiết trong biểu đồ hiệu năng.</figcaption>
           </figure>
           <figure class="shot-panel" id="panel-display" role="tabpanel" aria-labelledby="tab-display" tabindex="0" hidden>
-            <a class="shot-link" href="../assets/display.png" target="_blank" rel="noopener" aria-label="Xem ảnh gốc · Màn hình">
-              <img src="../assets/display.png" alt="Tab Màn hình của AI Hub với cấu hình và điều khiển màn hình mẫu" loading="lazy" decoding="async">
+            <a class="shot-link" href="../assets/display-115-vi.png" target="_blank" rel="noopener" aria-label="Xem ảnh gốc · Màn hình">
+              <img src="../assets/display-115-vi.png" alt="Tab Màn hình của AI Hub với cấu hình và điều khiển màn hình mẫu" loading="lazy" decoding="async">
             </a>
             <figcaption>Lưu cấu hình màn hình và điều chỉnh các màn hình được hỗ trợ.</figcaption>
           </figure>
@@ -89,11 +89,11 @@
       <h2 id="features-title">Các công cụ hằng ngày ngay trên thanh menu.</h2>
       <article class="feature-card feature-highlight" aria-labelledby="update-title">
         <div>
-          <p class="eyebrow"><span aria-hidden="true"></span>Mới trong v1.1.1</p>
-          <h3 id="update-title">Tải bản cập nhật trong khi làm việc.</h3>
-          <p>Chọn <strong>Cập nhật</strong> trên thanh đầu của bảng AI Hub. Ứng dụng tải và xác minh bộ cài trong nền. Khi hoàn tất, chọn <strong>Mở bộ cài</strong>.</p>
+          <p class="eyebrow"><span aria-hidden="true"></span>Mới trong v1.1.5</p>
+          <h3 id="update-title">Chỉnh thử, so sánh rồi chọn mức ưng ý.</h3>
+          <p>Kéo thanh trượt trong mục <strong>Màn hình</strong>. Vạch nhỏ đánh dấu mức ban đầu. Giữ <strong>phím cách</strong> để so sánh rồi thả ra để xem mức vừa chỉnh. Nhấn <strong>Esc</strong> để hoàn tác hoặc bấm <strong>Lưu</strong> để chọn cấu hình trước khi hết 20 giây.</p>
         </div>
-        <img src="../assets/update-header.png" width="440" height="94" loading="lazy" alt="Bảng AI Hub với nút Update nằm giữa thanh đầu">
+        <img src="../assets/display-115-vi.png" width="440" height="407" loading="lazy" alt="AI Hub hiển thị độ sáng từ 40% lên 65% và nút Lưu đếm ngược 20 giây">
       </article>
       <div class="feature-grid">
           <article class="feature-card"><h3>Hạn mức AI</h3><p>Xem hạn mức và giờ đặt lại của Codex, Antigravity, Claude và Grok. Ghim tối đa hai chỉ số tài khoản lên thanh menu.</p></article>
@@ -104,13 +104,13 @@
     </section>
     <section class="wrap section" id="new" aria-labelledby="new-title">
       <div class="new-panel">
-        <p class="eyebrow"><span aria-hidden="true"></span>Có gì mới</p>
-        <h2 id="new-title">Lưu bố cục. Giữ máy thức đến khi xong.</h2>
+        <p class="eyebrow"><span aria-hidden="true"></span>Có gì mới · 1.1.5</p>
+        <h2 id="new-title">Hai màn hình, một góc làm việc.</h2>
         <div class="feature-grid">
-          <article class="feature-card"><h3>Cấu hình màn hình</h3><p>Lưu và khôi phục bố cục, nhóm màn hình và tạo màn hình ảo. Các điều khiển phần cứng tùy thuộc vào màn hình.</p></article>
-          <article class="feature-card"><h3>Đến khi xong</h3><p>Trì hoãn chế độ ngủ do không hoạt động khi chạy lệnh terminal, truyền tệp hoặc dùng tác nhân CLI được nhận diện. Có thể đặt thời hạn.</p></article>
-          <article class="feature-card"><h3>Điều khiển quạt</h3><p>Xem tốc độ quạt và nhiệt độ CPU trên máy được hỗ trợ. Bật Full blast cần quyền hệ thống và phần cứng tương thích.</p></article>
-          <article class="feature-card"><h3>Xem trước khi dọn dẹp</h3><p>Kiểm tra các nhóm bộ nhớ đệm đủ điều kiện và so sánh dung lượng trống trước, sau khi dọn. Thu gọn bản chụp Time Machine cục bộ có thể xóa các điểm khôi phục cục bộ.</p></article>
+          <article class="feature-card"><h3>Chỉnh hình nền</h3><p>Trải một ảnh qua màn dọc và màn ngang, lặp lại cùng một ảnh hoặc chọn ảnh riêng cho từng màn.</p></article>
+          <article class="feature-card"><h3>Bố cục đã lưu</h3><p>Lưu cách căn ảnh cùng cấu hình màn hình. Dùng bút chì để sửa hoặc thùng rác để gỡ bố cục mà vẫn giữ cấu hình.</p></article>
+          <article class="feature-card"><h3>Hoàn tác từng thông số</h3><p>Bấm ↶ cạnh thông số cần hoàn tác hoặc kéo thanh trượt về vạch đánh dấu. Dấu ✓ cho biết bạn đã về đúng mức cũ.</p></article>
+          <article class="feature-card"><h3>Dễ mở và thu gọn</h3><p>Bấm vào bất cứ đâu trên hàng Bố cục và màu sắc hoặc Tùy chọn nâng cao để mở hay thu gọn.</p></article>
         </div>
       </div>
     </section>
@@ -118,11 +118,12 @@
       <div>
         <h2 id="download-title">Tải AI Hub cho máy Mac.</h2>
         <p class="section-intro">Yêu cầu Apple Silicon (M1 trở lên) và macOS 14 trở lên. Mở tệp DMG đã tải rồi kéo AI Hub vào Applications.</p>
+        <p class="privacy">Bản này chưa được Apple công chứng và không hỗ trợ cài dịch vụ nền System Access.</p>
         <p class="privacy">Thông tin xác thực của tài khoản AI đã lưu được giữ cục bộ trong Keychain của macOS.</p>
       </div>
       <div class="actions">
-        <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/download/v1.1.1/AI-Hub-1.1.1-macOS-arm64.dmg">Tải AI Hub · v1.1.1 <span aria-hidden="true">↓</span></a>
-        <a class="button secondary" href="https://github.com/b4chnh/ai-hub/releases/tag/v1.1.1">Ghi chú phát hành <span aria-hidden="true">↗</span></a>
+        <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/download/v1.1.5/AI-Hub-1.1.5-macOS-arm64.dmg">Tải AI Hub · v1.1.5 <span aria-hidden="true">↓</span></a>
+        <a class="button secondary" href="https://github.com/b4chnh/ai-hub/releases/tag/v1.1.5">Ghi chú phát hành <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>

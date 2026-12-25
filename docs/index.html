@@ -14,7 +14,7 @@
   <link rel="alternate" hreflang="en" href="https://b4chnh.github.io/ai-hub/">
   <link rel="alternate" hreflang="vi" href="https://b4chnh.github.io/ai-hub/vi/">
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
-  <link rel="stylesheet" href="./assets/site.css?v=1.1.1">
+  <link rel="stylesheet" href="./assets/site.css?v=1.1.5">
   <script src="./assets/site.js" defer></script>
 </head>
 <body>
@@ -41,7 +41,7 @@
           <h1 id="hero-title">Your AI accounts.<br><em>Your Mac.</em></h1>
           <p class="intro">Check AI quotas, switch supported accounts, and see how your Mac is running. All from the menu bar.</p>
           <div class="actions">
-            <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/download/v1.1.1/AI-Hub-1.1.1-macOS-arm64.dmg">Get AI Hub · v1.1.1 <span aria-hidden="true">↓</span></a>
+            <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/download/v1.1.5/AI-Hub-1.1.5-macOS-arm64.dmg">Get AI Hub · v1.1.5 <span aria-hidden="true">↓</span></a>
             <a class="button secondary" href="#features">Explore features <span aria-hidden="true">↘</span></a>
           </div>
           <p class="requirements">macOS 14 or later · Apple Silicon</p>
@@ -59,7 +59,7 @@
           </div>
           <figure class="shot-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
             <a class="shot-link" href="./assets/overview.png" target="_blank" rel="noopener" aria-label="View full size · Overview">
-              <img src="./assets/overview.png" alt="AI Hub Overview showing the Mac summary and AI quotas" decoding="async">
+              <img src="./assets/overview.png" alt="AI Hub Overview showing the Mac summary and AI quotas" decoding="sync" fetchpriority="high">
             </a>
             <figcaption>See system vitals and AI quotas together in the menu bar panel.</figcaption>
           </figure>
@@ -76,8 +76,8 @@
             <figcaption>Review CPU, memory, disk, and network activity, then drill into performance charts.</figcaption>
           </figure>
           <figure class="shot-panel" id="panel-display" role="tabpanel" aria-labelledby="tab-display" tabindex="0" hidden>
-            <a class="shot-link" href="./assets/display.png" target="_blank" rel="noopener" aria-label="View full size · Displays">
-              <img src="./assets/display.png" alt="AI Hub Display tab with sample layouts and monitor controls" loading="lazy" decoding="async">
+            <a class="shot-link" href="./assets/display-115-en.png" target="_blank" rel="noopener" aria-label="View full size · Displays">
+              <img src="./assets/display-115-en.png" alt="AI Hub Display tab with sample layouts and monitor controls" loading="lazy" decoding="async">
             </a>
             <figcaption>Save display profiles and adjust supported monitors.</figcaption>
           </figure>
@@ -89,11 +89,11 @@
       <h2 id="features-title">Keep everyday controls close.</h2>
       <article class="feature-card feature-highlight" aria-labelledby="update-title">
         <div>
-          <p class="eyebrow"><span aria-hidden="true"></span>New in v1.1.1</p>
-          <h3 id="update-title">Download updates while you work.</h3>
-          <p>Choose <strong>Update</strong> at the top of the AI Hub panel. AI Hub downloads and verifies the new installer in the background. When it’s ready, choose <strong>Open installer</strong>.</p>
+          <p class="eyebrow"><span aria-hidden="true"></span>New in v1.1.5</p>
+          <h3 id="update-title">Try a new setting. Keep the one you like.</h3>
+          <p>Drag a slider in <strong>Display</strong>. The marker shows where you started. Hold <strong>Space</strong> to compare, then release it to see your changes. Press <strong>Esc</strong> to revert, or choose <strong>Save</strong> to pick a profile before the 20-second timer runs out.</p>
         </div>
-        <img src="./assets/update-header.png" width="440" height="94" loading="lazy" alt="AI Hub’s menu bar panel with the Update button centered in the header">
+        <img src="./assets/display-115-en.png" width="440" height="407" loading="lazy" alt="AI Hub display preview with brightness changed from 40% to 65% and a 20-second Save timer">
       </article>
       <div class="feature-grid">
           <article class="feature-card"><h3>AI usage</h3><p>See quota and reset times for Codex, Antigravity, Claude, and Grok. Pin up to two account metrics to the menu bar.</p></article>
@@ -104,13 +104,13 @@
     </section>
     <section class="wrap section" id="new" aria-labelledby="new-title">
       <div class="new-panel">
-        <p class="eyebrow"><span aria-hidden="true"></span>What’s new</p>
-        <h2 id="new-title">Set up your workspace. Let jobs finish.</h2>
+        <p class="eyebrow"><span aria-hidden="true"></span>What’s new · 1.1.5</p>
+        <h2 id="new-title">One workspace, two displays.</h2>
         <div class="feature-grid">
-          <article class="feature-card"><h3>Display profiles</h3><p>Save and restore layouts, group displays, and create virtual screens. Hardware controls vary by display.</p></article>
-          <article class="feature-card"><h3>Until done</h3><p>Defer idle sleep during recognized terminal commands, transfers, and CLI agent activity. Set a time limit when you need one.</p></article>
-          <article class="feature-card"><h3>Fan control</h3><p>See fan speed and CPU temperature on supported Macs. Switching to Full blast requires system access and compatible hardware.</p></article>
-          <article class="feature-card"><h3>Cleanup review</h3><p>Review eligible caches and see real disk space before and after cleanup. Local Time Machine snapshot thinning can remove local restore points.</p></article>
+          <article class="feature-card"><h3>Wallpaper Studio</h3><p>Span a panorama across a portrait and a landscape display, repeat one image, or choose a different image for each screen.</p></article>
+          <article class="feature-card"><h3>Saved layouts</h3><p>Save the framing with your profile. Use the pencil to edit a layout or the trash button to remove it while keeping the profile.</p></article>
+          <article class="feature-card"><h3>Undo one adjustment</h3><p>Click ↶ next to a setting to restore it. Dragging back to the marker also restores the exact original level.</p></article>
+          <article class="feature-card"><h3>A larger click target</h3><p>Click anywhere in the Layout and color or Advanced options header to open or close the section.</p></article>
         </div>
       </div>
     </section>
@@ -118,11 +118,12 @@
       <div>
         <h2 id="download-title">Get AI Hub for your Mac.</h2>
         <p class="section-intro">Requires Apple Silicon (M1 or later) and macOS 14 or later. Open the downloaded DMG and drag AI Hub to Applications.</p>
+        <p class="privacy">This build is not notarized by Apple and cannot install the System Access helper.</p>
         <p class="privacy">Saved AI account credentials are stored locally in macOS Keychain.</p>
       </div>
       <div class="actions">
-        <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/download/v1.1.1/AI-Hub-1.1.1-macOS-arm64.dmg">Get AI Hub · v1.1.1 <span aria-hidden="true">↓</span></a>
-        <a class="button secondary" href="https://github.com/b4chnh/ai-hub/releases/tag/v1.1.1">Release notes <span aria-hidden="true">↗</span></a>
+        <a class="button primary" href="https://github.com/b4chnh/ai-hub/releases/download/v1.1.5/AI-Hub-1.1.5-macOS-arm64.dmg">Get AI Hub · v1.1.5 <span aria-hidden="true">↓</span></a>
+        <a class="button secondary" href="https://github.com/b4chnh/ai-hub/releases/tag/v1.1.5">Release notes <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
